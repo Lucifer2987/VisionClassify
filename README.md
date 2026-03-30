@@ -68,7 +68,7 @@ All Python packages are listed in `requirements.txt`.
 ### Step 1 — Clone / download this repository
 
 ```bash
-git clone <your-repo-url>
+git clone (https://github.com/Lucifer2987/VisionClassify.git)
 cd CVP
 ```
 
