@@ -1,0 +1,25 @@
+# Default configuration for VisionClassify
+# Override any value via CLI flags; this file sets the defaults.
+
+data:
+  dir: "./data"
+  batch_size: 64
+  val_fraction: 0.1
+  num_workers: 2
+
+training:
+  epochs: 30
+  optimizer: "adam"      # "adam" or "sgd"
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 10           # early-stopping patience (epochs)
+
+model:
+  name: "custom_cnn"     # "custom_cnn" or "resnet18"
+  num_classes: 10
+  dropout_rate: 0.5      # only for custom_cnn
+  fine_tune: true        # only for resnet18
+
+paths:
+  results_dir: "./results"
+  checkpoint: null       # path to a checkpoint to resume from
